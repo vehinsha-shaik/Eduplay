@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="dashboard-container">
+    <h2>👋 Welcome to EduPlay</h2>
+    <p>Choose what you want to do next</p>
+
+    <div class="dashboard-cards">
+        <a href="/lessons" class="dash-card">
+            📘 Take Lesson
+        </a>
+
+        <a href="/quizzes" class="dash-card">
+            🧠 Take Quiz
+        </a>
+    </div>
+
+    <div class="quiz-scores">
+        <h3>📊 Your Quiz Scores</h3>
+
+        {% if scores %}
+            <ul>
+                {% for quiz, score in scores.items() %}
+                    <li>{{ quiz }} : {{ score }}/5</li>
+                {% endfor %}
+            </ul>
+        {% else %}
+            <p>No quiz attempted yet</p>
+        {% endif %}
+    </div>
+
+</div>
+
+</body>
+</html>

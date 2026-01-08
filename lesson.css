@@ -1,0 +1,62 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #935539;
+    margin: 0;
+    padding: 0;
+}
+
+.lesson-container {
+    max-width: 900px;
+    margin: auto;
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+    color: #0c141c;
+    margin-bottom: 30px;
+}
+
+.lesson-card {
+    background: rgb(206, 140, 79);
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.lesson-card h2 {
+    color: #111d2a;
+}
+
+.example-box {
+    background:#fff3cd ;
+    padding: 15px;
+    border-left: 5px solid #1e90ff;
+    margin-top: 10px;
+    border-radius: 8px;
+}
+
+.number-line {
+    background: #fff3cd;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 18px;
+}
+
+.quiz-btn {
+    display: block;
+    width: fit-content;
+    margin: 30px auto;
+    padding: 12px 25px;
+    background: #180d01;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-size: 18px;
+}
+
+.quiz-btn:hover {
+    background: #e2b82f;
+}

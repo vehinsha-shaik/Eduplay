@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        body { font-family: Arial; text-align: center; padding: 50px; background: #f0f4f8; }
+        .result-card { background: #fff; padding: 40px; border-radius: 20px; display: inline-block; box-shadow: 0 5px 20px rgba(0,0,0,0.1);}
+        h1 { color: #28a745; }
+        .btn { display: inline-block; margin: 15px; padding: 10px 25px; background-color: #007bff; color: #fff; text-decoration: none; border-radius: 8px; font-size: 16px; }
+        .btn:hover { background-color: #0056b3; }
+    </style>
+</head>
+<body>
+
+<div class="result-card">
+    <h1>🎉 Congratulations!</h1>
+    <p>You scored <strong>{{ score }}</strong> out of <strong>{{ total }}</strong></p>
+
+    <a class="btn" href="{{ url_for('lessons') }}">Go to Lesson List</a>
+
+    {% if lesson_id + 1 <= 2 %}  <!-- Update '2' if you have more lessons -->
+        <a class="btn" href="{{ url_for('lesson', lesson_id=lesson_id + 1) }}">Next Lesson</a>
+    {% endif %}
+</div>
+
+</body>
+</html>
